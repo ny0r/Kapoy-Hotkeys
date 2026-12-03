@@ -1,9 +1,9 @@
 {
   "name": "Kapoy Annotations & Hotkeys",
-  "version": "6.6.1",
+  "version": "6.6.2",
   "changes": [
-    "Restore automatic trigger expansion across editable Minted text boxes",
-    "Keep optional approved-field restrictions and emergency Safe Mode",
-    "Support comment boxes, text inputs and editable regions without manual setup"
+    "Move all nine footer tools into a vertical left navigation rail",
+    "Keep navigation accessible when the shortcut sidebar is collapsed",
+    "Retain a slim status footer and responsive editor layout"
   ]
 }
