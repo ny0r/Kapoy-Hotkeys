@@ -1,5 +1,10 @@
 # Changelog
 
+## 6.4.2
+- Install now button in update notifications and the workspace banner
+- One-click access to the official Tampermonkey installer
+- Automatic updates and saved settings remain unchanged
+
 ## 6.4.1
 - Updates are now visible inside the Kapoy workspace
 - Dedicated update center with release notes and installation status
