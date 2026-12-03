@@ -1,5 +1,13 @@
 # Changelog
 
+## 6.6
+- Verified note-field allowlist and emergency safe mode
+- CSS-only annotation formatting and indexed trigger matching
+- Local diagnostics, guarded event handlers and restricted update networking
+- Explicit field approval is required by default; use Settings → Safety & performance to select a field. Optional heuristic fallback is less safe.
+- Safe Mode pauses script-driven insertion and update requests; native Tampermonkey updates are independent.
+- CSS-only formatting does not rewrite annotation text nodes.
+
 ## 6.5
 - 33 dark gradient themes with AMOLED Black for new users
 - Live theme previews, favorites and custom gradient controls
