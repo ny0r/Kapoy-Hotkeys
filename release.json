@@ -1,9 +1,9 @@
 {
   "name": "Kapoy Annotations & Hotkeys",
-  "version": "6.6",
+  "version": "6.6.1",
   "changes": [
-    "Verified note-field allowlist and emergency safe mode",
-    "CSS-only annotation formatting and indexed trigger matching",
-    "Local diagnostics, guarded event handlers and restricted update networking"
+    "Restore automatic trigger expansion across editable Minted text boxes",
+    "Keep optional approved-field restrictions and emergency Safe Mode",
+    "Support comment boxes, text inputs and editable regions without manual setup"
   ]
 }
