@@ -1,5 +1,12 @@
 # Changelog
 
+## 6.3
+- Detect new releases every five minutes on visible Minted proof pages.
+- Native Tampermonkey updates remain responsible for installing releases; no automatic redirect to GitHub.
+- New-release launcher indicator, local detected/installed version history and installed-version changelog.
+- Non-intrusive notifications and live refresh of software update details.
+- Existing storage keys and page restrictions unchanged.
+
 ## 6.2
 - Automatic GitHub release checks on Minted proof pages (six-hour interval).
 - Pastel update notification, Update now installer link, and 24-hour per-version snooze.
