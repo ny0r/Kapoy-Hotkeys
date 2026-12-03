@@ -1,5 +1,10 @@
 # Changelog
 
+## 6.6.4
+- Full-width My Shortcuts workspace with dedicated New Shortcut rail action
+- Open add/edit forms only when needed, with a return-to-shortcuts action
+- Keep existing tools, themes, storage and update safeguards
+
 ## 6.6.3
 - Fix navigation rail width and restore the shortcut list layout
 - Resolve legacy grid CSS conflicts across desktop and narrow layouts
