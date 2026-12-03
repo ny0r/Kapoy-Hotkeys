@@ -1,5 +1,10 @@
 # Changelog
 
+## 6.6.7
+- Highlight the active left navigation item using the current theme
+- Keep selection synchronized with shortcuts, editor, settings and recovery views
+- Preserve the current view highlight when backup or import is cancelled
+
 ## 6.6.6
 - Simplified settings with obsolete sidebar and focus controls removed
 - Consolidated field protection, theme selection and recovery controls
