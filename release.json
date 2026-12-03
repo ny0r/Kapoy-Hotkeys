@@ -1,9 +1,9 @@
 {
   "name": "Kapoy Annotations & Hotkeys",
-  "version": "6.4",
+  "version": "6.4.1",
   "changes": [
-    "15-minute smart release checks on visible Minted proof pages",
-    "Lightweight release metadata, shared cross-tab cache and retry backoff",
-    "Manual checks and automatic notifications remain available"
+    "Updates are now visible inside the Kapoy workspace",
+    "Dedicated update center with release notes and installation status",
+    "Native Tampermonkey installation and optional installer fallback"
   ]
 }
