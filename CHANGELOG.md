@@ -1,5 +1,11 @@
 # Changelog
 
+## 6.5
+- 33 dark gradient themes with AMOLED Black for new users
+- Live theme previews, favorites and custom gradient controls
+- Local theme import/export and coordinated typography, icons and scrollbars
+- Existing users keep their original appearance; new users default to AMOLED Black.
+
 ## 6.4.2
 - Install now button in update notifications and the workspace banner
 - One-click access to the official Tampermonkey installer
