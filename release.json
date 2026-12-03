@@ -1,9 +1,9 @@
 {
   "name": "Kapoy Annotations & Hotkeys",
-  "version": "6.4.2",
+  "version": "6.5",
   "changes": [
-    "Install now button in update notifications and the workspace banner",
-    "One-click access to the official Tampermonkey installer",
-    "Automatic updates and saved settings remain unchanged"
+    "33 dark gradient themes with AMOLED Black for new users",
+    "Live theme previews, favorites and custom gradient controls",
+    "Local theme import/export and coordinated typography, icons and scrollbars"
   ]
 }
