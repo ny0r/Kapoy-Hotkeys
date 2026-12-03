@@ -1,8 +1,9 @@
 {
   "name": "Kapoy Annotations & Hotkeys",
-  "version": "6.6.8",
+  "version": "6.7",
   "changes": [
-    "Make New shortcut use the same inactive navigation style as every other tool",
-    "Keep gradient highlighting exclusive to the currently selected section"
+    "Safer cross-tab library merging and separate usage metadata",
+    "Bounded trigger matching, safer insertion and import validation",
+    "Refined workspace controls, cache-busting installer and persistent regression checks"
   ]
 }
