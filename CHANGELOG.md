@@ -1,5 +1,9 @@
 # Changelog
 
+## 6.6.8
+- Make New shortcut use the same inactive navigation style as every other tool
+- Keep gradient highlighting exclusive to the currently selected section
+
 ## 6.6.7
 - Highlight the active left navigation item using the current theme
 - Keep selection synchronized with shortcuts, editor, settings and recovery views
