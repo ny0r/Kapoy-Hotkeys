@@ -1,5 +1,9 @@
 # Changelog
 
+## 6.3.1
+- Consistent action button spacing across the workspace.
+- Professional note library action buttons now wrap with an 8px gap.
+
 ## 6.3
 - Detect new releases every five minutes on visible Minted proof pages.
 - Native Tampermonkey updates remain responsible for installing releases; no automatic redirect to GitHub.
