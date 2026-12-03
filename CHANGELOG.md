@@ -1,5 +1,11 @@
 # Changelog
 
+## 6.6.1
+- Restore automatic trigger expansion across editable Minted text boxes
+- Keep optional approved-field restrictions and emergency Safe Mode
+- Support comment boxes, text inputs and editable regions without manual setup
+- Existing V6.6 users migrate to All editable text boxes mode. Sensitive, unsupported, disabled and read-only fields remain excluded.
+
 ## 6.6
 - Verified note-field allowlist and emergency safe mode
 - CSS-only annotation formatting and indexed trigger matching
