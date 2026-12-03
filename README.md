@@ -13,3 +13,8 @@ Tampermonkey checks the script's `@updateURL` on its configured schedule. To pub
 ## Privacy
 
 Notes and settings are stored locally by Tampermonkey. Do not commit exported notes, customer information, or credentials. The script is restricted to the Minted proof item detail page. It does not automatically submit notes.
+
+## In-app release detection (6.4+)
+Kapoy checks `release.json` every 15 minutes while a Minted proof page is visible. The shared cache and request lease reduce duplicate checks across tabs. Failed checks back off up to six hours; manual checks bypass the cooldown. Native Tampermonkey updates still use the full script URL.
+
+When publishing, update both `Kapoy-Hotkeys.user.js` and `release.json` with the same version and release notes (prefer one commit), and update `CHANGELOG.md`. A script-only version bump will still be picked up by Tampermonkey, but in-app detection uses the manifest.
