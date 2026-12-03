@@ -1,5 +1,12 @@
 # Changelog
 
+## 6.6.6
+- Simplified settings with obsolete sidebar and focus controls removed
+- Consolidated field protection, theme selection and recovery controls
+- Kept full-width shortcut navigation, saved preferences and safety features
+- Removed duplicate export and history links from Settings; use Recovery for full workspace export and library version restoration.
+- Legacy appearance preferences remain stored; the theme collection is the primary appearance selector.
+
 ## 6.6.5
 - Show full navigation labels on one line without ellipses
 - Widen the vertical rail and retain readable labels on narrow screens
