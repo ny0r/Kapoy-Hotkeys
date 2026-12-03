@@ -1,5 +1,9 @@
 # Changelog
 
+## 6.6.3
+- Fix navigation rail width and restore the shortcut list layout
+- Resolve legacy grid CSS conflicts across desktop and narrow layouts
+
 ## 6.6.2
 - Move all nine footer tools into a vertical left navigation rail
 - Keep navigation accessible when the shortcut sidebar is collapsed
