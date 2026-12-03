@@ -1,5 +1,10 @@
 # Changelog
 
+## 6.4.1
+- Updates are now visible inside the Kapoy workspace
+- Dedicated update center with release notes and installation status
+- Native Tampermonkey installation and optional installer fallback
+
 ## 6.4
 - Fifteen-minute checks on visible proof pages, including startup and return-to-tab checks.
 - Lightweight `release.json` metadata and shared Tampermonkey cache with a best-effort cross-tab request lease.
