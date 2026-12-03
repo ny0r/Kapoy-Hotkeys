@@ -1,9 +1,9 @@
 {
   "name": "Kapoy Annotations & Hotkeys",
-  "version": "6.5",
+  "version": "6.6",
   "changes": [
-    "33 dark gradient themes with AMOLED Black for new users",
-    "Live theme previews, favorites and custom gradient controls",
-    "Local theme import/export and coordinated typography, icons and scrollbars"
+    "Verified note-field allowlist and emergency safe mode",
+    "CSS-only annotation formatting and indexed trigger matching",
+    "Local diagnostics, guarded event handlers and restricted update networking"
   ]
 }
