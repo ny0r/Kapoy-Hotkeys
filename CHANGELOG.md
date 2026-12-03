@@ -1,5 +1,9 @@
 # Changelog
 
+## 6.6.5
+- Show full navigation labels on one line without ellipses
+- Widen the vertical rail and retain readable labels on narrow screens
+
 ## 6.6.4
 - Full-width My Shortcuts workspace with dedicated New Shortcut rail action
 - Open add/edit forms only when needed, with a return-to-shortcuts action
