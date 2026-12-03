@@ -1,5 +1,10 @@
 # Changelog
 
+## 6.6.2
+- Move all nine footer tools into a vertical left navigation rail
+- Keep navigation accessible when the shortcut sidebar is collapsed
+- Retain a slim status footer and responsive editor layout
+
 ## 6.6.1
 - Restore automatic trigger expansion across editable Minted text boxes
 - Keep optional approved-field restrictions and emergency Safe Mode
