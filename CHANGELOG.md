@@ -1,5 +1,13 @@
 # Changelog
 
+## 6.7
+- Safer cross-tab library merging and separate usage metadata
+- Bounded trigger matching, safer insertion and import validation
+- Refined workspace controls, cache-busting installer and persistent regression checks
+- Concurrent same-note edits retain the remote version and save a local recovery draft. Coordination is best effort, not atomic.
+- Workspace exports include safety preferences; malformed notes are quarantined for local recovery.
+- No forced page refresh or additional Minted network requests.
+
 ## 6.6.8
 - Make New shortcut use the same inactive navigation style as every other tool
 - Keep gradient highlighting exclusive to the currently selected section
