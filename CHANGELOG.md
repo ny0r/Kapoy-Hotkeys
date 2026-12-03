@@ -1,0 +1,14 @@
+# Changelog
+
+## 6.2
+- Automatic GitHub release checks on Minted proof pages (six-hour interval).
+- Pastel update notification, Update now installer link, and 24-hour per-version snooze.
+- Installed-version notification for subsequent upgrades, manual checks and version details in Settings.
+- Existing notes, settings and storage keys retained.
+- New Tampermonkey network permission is limited to raw.githubusercontent.com; only public script metadata is used.
+
+## 6.1.1
+- GitHub installation and automatic update URLs.
+
+## Publishing future versions
+Increase `@version` in `Kapoy-Hotkeys.user.js` and replace the `// Release note:` lines in the metadata header with the new changes. Keep the script identity and update URLs stable. Update this changelog and commit to main. Tampermonkey controls installation timing and permission approval.
