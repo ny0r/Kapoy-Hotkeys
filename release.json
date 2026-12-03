@@ -1,9 +1,8 @@
 {
   "name": "Kapoy Annotations & Hotkeys",
-  "version": "6.6.7",
+  "version": "6.6.8",
   "changes": [
-    "Highlight the active left navigation item using the current theme",
-    "Keep selection synchronized with shortcuts, editor, settings and recovery views",
-    "Preserve the current view highlight when backup or import is cancelled"
+    "Make New shortcut use the same inactive navigation style as every other tool",
+    "Keep gradient highlighting exclusive to the currently selected section"
   ]
 }
