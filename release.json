@@ -1,0 +1,9 @@
+{
+  "name": "Kapoy Annotations & Hotkeys",
+  "version": "6.4",
+  "changes": [
+    "15-minute smart release checks on visible Minted proof pages",
+    "Lightweight release metadata, shared cross-tab cache and retry backoff",
+    "Manual checks and automatic notifications remain available"
+  ]
+}
