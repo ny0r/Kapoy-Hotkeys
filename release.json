@@ -1,9 +1,9 @@
 {
   "name": "Kapoy Annotations & Hotkeys",
-  "version": "6.6.6",
+  "version": "6.6.7",
   "changes": [
-    "Simplified settings with obsolete sidebar and focus controls removed",
-    "Consolidated field protection, theme selection and recovery controls",
-    "Kept full-width shortcut navigation, saved preferences and safety features"
+    "Highlight the active left navigation item using the current theme",
+    "Keep selection synchronized with shortcuts, editor, settings and recovery views",
+    "Preserve the current view highlight when backup or import is cancelled"
   ]
 }
