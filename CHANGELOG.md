@@ -1,5 +1,11 @@
 # Changelog
 
+## 6.4
+- Fifteen-minute checks on visible proof pages, including startup and return-to-tab checks.
+- Lightweight `release.json` metadata and shared Tampermonkey cache with a best-effort cross-tab request lease.
+- Exponential retry backoff from 15 minutes up to six hours; manual checks can bypass the cooldown.
+- Existing notifications, installed-version history and native automatic installation retained.
+
 ## 6.3.1
 - Consistent action button spacing across the workspace.
 - Professional note library action buttons now wrap with an 8px gap.
@@ -22,4 +28,4 @@
 - GitHub installation and automatic update URLs.
 
 ## Publishing future versions
-Increase `@version` in `Kapoy-Hotkeys.user.js` and replace the `// Release note:` lines in the metadata header with the new changes. Keep the script identity and update URLs stable. Update this changelog and commit to main. Tampermonkey controls installation timing and permission approval.
+Increase `@version` in `Kapoy-Hotkeys.user.js` and replace the `// Release note:` lines in the metadata header with the new changes. Keep the script identity and update URLs stable. Update `release.json` with the same version and release notes, update this changelog and commit all release files to main. Tampermonkey controls installation timing and permission approval.
