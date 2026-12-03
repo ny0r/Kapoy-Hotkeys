@@ -1,9 +1,8 @@
 {
   "name": "Kapoy Annotations & Hotkeys",
-  "version": "6.6.4",
+  "version": "6.6.5",
   "changes": [
-    "Full-width My Shortcuts workspace with dedicated New Shortcut rail action",
-    "Open add/edit forms only when needed, with a return-to-shortcuts action",
-    "Keep existing tools, themes, storage and update safeguards"
+    "Show full navigation labels on one line without ellipses",
+    "Widen the vertical rail and retain readable labels on narrow screens"
   ]
 }
