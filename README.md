@@ -2,7 +2,7 @@
 
 **Professional text expansion, customer-note management and annotation tools for Minted proof detail pages.**
 
-![Version](https://img.shields.io/badge/version-6.7-informational) ![Platform](https://img.shields.io/badge/platform-Tampermonkey-informational) ![Updates](https://img.shields.io/badge/updates-GitHub-informational)
+![Version](https://img.shields.io/badge/version-6.7.1-informational) ![Platform](https://img.shields.io/badge/platform-Tampermonkey-informational) ![Updates](https://img.shields.io/badge/updates-GitHub-informational)
 
 [Install Kapoy Hotkeys](https://raw.githubusercontent.com/ny0r/Kapoy-Hotkeys/main/Kapoy-Hotkeys.user.js) · [Changelog](CHANGELOG.md) · [Report an issue](https://github.com/ny0r/Kapoy-Hotkeys/issues)
 
@@ -16,6 +16,7 @@ An independent browser userscript designed to streamline repetitive proofing tas
 - **Vertical navigation:** Single-line labels, consistent SVG icons and theme-matched active-page highlights.
 - **Compose:** Combine, reorder, review, copy or insert saved customer notes.
 - **Annotations:** CSS-only display formatting and local keyword-based note suggestions.
+- **Photo Tray:** Open the Minted customer photo tray in a new tab using the left navigation. No automatic photo requests or page modifications.
 - **Library:** Bulk shortcut management, categories and selected exports.
 - **Recovery:** Local snapshots, library restoration and workspace export.
 - **Statistics:** Local expansion counts and estimated characters/time saved.
