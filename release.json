@@ -1,9 +1,8 @@
 {
   "name": "Kapoy Annotations & Hotkeys",
-  "version": "6.7",
+  "version": "6.7.1",
   "changes": [
-    "Safer cross-tab library merging and separate usage metadata",
-    "Bounded trigger matching, safer insertion and import validation",
-    "Refined workspace controls, cache-busting installer and persistent regression checks"
+    "Add Photo Tray shortcut to the left navigation",
+    "Open the Minted customer photo tray in a new tab only when clicked"
   ]
 }
