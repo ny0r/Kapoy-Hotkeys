@@ -1,5 +1,9 @@
 # Changelog
 
+## 6.7.1
+- Add Photo Tray shortcut to the left navigation
+- Open the Minted customer photo tray in a new tab only when clicked
+
 ## 6.7
 - Safer cross-tab library merging and separate usage metadata
 - Bounded trigger matching, safer insertion and import validation
