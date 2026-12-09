@@ -2,7 +2,7 @@
 
 **Professional text expansion, customer-note management and annotation tools for Minted proof detail pages.**
 
-![Version](https://img.shields.io/badge/version-6.7.1-informational) ![Platform](https://img.shields.io/badge/platform-Tampermonkey-informational) ![Updates](https://img.shields.io/badge/updates-GitHub-informational)
+![Version](https://img.shields.io/badge/version-6.8-informational) ![Platform](https://img.shields.io/badge/platform-Tampermonkey-informational) ![Updates](https://img.shields.io/badge/updates-GitHub-informational)
 
 [Install Kapoy Hotkeys](https://raw.githubusercontent.com/ny0r/Kapoy-Hotkeys/main/Kapoy-Hotkeys.user.js) · [Changelog](CHANGELOG.md) · [Report an issue](https://github.com/ny0r/Kapoy-Hotkeys/issues)
 
@@ -93,3 +93,9 @@ See the [changelog](CHANGELOG.md) for release history. Report issues with the in
 Library edits are merged against the latest stored notes. Conflicting same-note edits retain the remote version and expose a local recovery draft in Recovery. This reduces stale-tab overwrites but is not an atomic storage transaction. Workspace exports include safety preferences; malformed notes can be exported from Recovery. Install Now adds a version and cache-busting query to the official script URL; verify the installer version before confirming.
 
 Run `node tests/regression.mjs` from the repository root. GitHub Actions runs syntax and regression checks on main pushes and pull requests. Live Minted compatibility requires separate testing.
+
+## Professional Workflow & Stability (6.8)
+
+My Shortcuts includes Quick Copy, usage counts, recent/frequency sorting, debounced search, and arrow-key navigation within the list. Library includes Select visible, Clear selection, and bulk pin/unpin/category actions. Live suggestions support click or Alt+Down followed by arrows/Enter; unarmed suggestions do not take over normal Enter or arrow keys. Undo/redo checks the current field and value before restoring text. Theme rendering adjusts low-contrast gradient endpoints while retaining stored colors. Install Now uses a validated pinned script commit when provided by release metadata and otherwise uses the official cache-busting branch URL. Save active proof work and refresh manually after installation.
+
+QA: `node tests/regression.mjs` runs syntax, merge, trigger, 1,000-shortcut and 33-theme checks. With Playwright and Chromium installed, `node tests/browser.mjs` exercises an offline simulated proof page (no real Minted requests). GitHub Actions runs both suites. Live authenticated Minted behavior is still a separate verification step.
