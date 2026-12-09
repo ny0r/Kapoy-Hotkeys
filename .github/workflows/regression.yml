@@ -1,7 +1,7 @@
 name: Kapoy regression checks
 on:
   push:
-    branches: [main]
+    branches: [main, 'release/**']
   pull_request:
 permissions:
   contents: read
@@ -15,3 +15,6 @@ jobs:
           node-version: '22'
       - run: node --check Kapoy-Hotkeys.user.js
       - run: node tests/regression.mjs
+      - run: npm install --no-save --no-package-lock playwright@1.51.1
+      - run: npx playwright install --with-deps chromium
+      - run: node tests/browser.mjs
