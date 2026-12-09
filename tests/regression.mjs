@@ -27,4 +27,30 @@ assert.ok(source.includes('const CHECK_INTERVAL=15*60*1000'));
 assert.ok(!source.includes('location.reload('));
 assert.ok(source.includes("safety.fieldMode==='all'"));
 assert.ok(source.includes('GM_addValueChangeListener(STORAGE'));
-console.log('Kapoy regression checks passed');
+
+const big=Array.from({length:1000},(_,i)=>({id:'x'+i,type:'text',trigger:'key'+i,note:'Note '+i,activation:'Tab'}));
+matchApi.set(big);
+for(let i=0;i<1000;i++)assert.equal(matchApi.match('prefix key'+i,'Tab').id,'x'+i);
+assert.equal(matchApi.match('prefixkey999','Tab'),null);
+const paletteApi=new Function('const prefs={},existingAppearance=null;'+extract('  const THEME_GROUPS=','  function applyGradientTheme')+'return {themeCatalog,themeTokens,contrastRatio68,readableGradient68};')();
+assert.equal(paletteApi.themeCatalog.length,33);
+for(const theme of paletteApi.themeCatalog){
+  const t=paletteApi.themeTokens(theme);
+  assert.ok(paletteApi.contrastRatio68(t['--kp-text'],t['--kp-base'])>=4.5);
+  assert.ok(paletteApi.contrastRatio68(t['--kp-text'],t['--kp-end'])>=4.5);
+  assert.ok(paletteApi.contrastRatio68(t['--kp-ink'],theme.a)>=4.5);
+  assert.ok(paletteApi.contrastRatio68(t['--kp-ink'],t['--kp-accent-end'])>=4.5);
+}
+const extreme=paletteApi.readableGradient68('#000000','#ffffff');
+assert.ok(paletteApi.contrastRatio68(extreme.ink,extreme.b)>=4.5);
+const totals=new Function(extract('function usageTotals68','  function renderList')+'return usageTotals68')();
+assert.equal(totals({a:{uses:{x:2}},b:{uses:{x:3}}}).get('x'),5);
+const manifestApi=new Function(extract('  function compareRelease','  const RELEASE_URL')+extract('  function parseManifest','  function retryDelay')+'return parseManifest')();
+assert.equal(manifestApi(JSON.stringify({...manifest,scriptCommit:'a'.repeat(40)})).scriptCommit,'a'.repeat(40));
+assert.equal(manifestApi(JSON.stringify({...manifest,scriptCommit:'https://example.com'})).scriptCommit,undefined);
+assert.ok(source.includes("btn('Photo Tray'"));
+assert.ok(source.includes('restoreExpansion68'));
+assert.ok(source.includes('suggestTimer68=setTimeout'));
+assert.ok(source.includes('kp-shortcut-card'));
+console.log('Kapoy regression checks passed (including 1000 shortcuts and 33 themes)');
+
