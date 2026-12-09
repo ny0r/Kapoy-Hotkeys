@@ -1,8 +1,10 @@
 {
   "name": "Kapoy Annotations & Hotkeys",
-  "version": "6.7.1",
+  "version": "6.8",
   "changes": [
-    "Add Photo Tray shortcut to the left navigation",
-    "Open the Minted customer photo tray in a new tab only when clicked"
-  ]
+    "Safer undo and redo, opt-in suggestion keys and debounced matching",
+    "Quick Copy, usage counts, recent sorting and bulk category tools",
+    "Theme contrast, resilient update links and browser regression coverage"
+  ],
+  "scriptCommit": "4899dfb7eb88e68e65f625762a013c69bc4691c5"
 }
