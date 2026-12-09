@@ -1,5 +1,14 @@
 # Changelog
 
+## 6.8
+- Safer undo and redo, opt-in suggestion keys and debounced matching
+- Quick Copy, usage counts, recent sorting and bulk category tools
+- Theme contrast, resilient update links and browser regression coverage
+- Suggestions use click or Alt+Down to opt in to keyboard navigation; ordinary activation keys retain their normal behavior.
+- Workspace theme contrast safeguards adjust rendered gradient endpoints when needed without overwriting saved colors.
+- Version-specific installation links can use a validated script commit from the release manifest. No forced refreshes or additional automated Minted requests.
+- Added offline Chromium fixture tests and 1,000-shortcut matching checks. Cross-tab merging remains best effort, not atomic.
+
 ## 6.7.1
 - Add Photo Tray shortcut to the left navigation
 - Open the Minted customer photo tray in a new tab only when clicked
